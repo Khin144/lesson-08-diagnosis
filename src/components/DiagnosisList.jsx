@@ -1,5 +1,6 @@
 // 診断一覧（★4 のところだけ編集する）
 // diagnoses の件数だけ、カードを並べる。
+
 import { Link } from "react-router";
 
 function DiagnosisList({ diagnoses }) {
@@ -12,7 +13,7 @@ function DiagnosisList({ diagnoses }) {
           <p className="card-text">{diagnosis.description}</p>
           <div className="card-action">
             {/* ★4 診断ごとに、移動先を変える */}
-            <Link to="/play">診断を始める</Link>
+            <Link to={`/play/${diagnosis.id}`}>診断を始める</Link>
           </div>
         </li>
       ))}
